@@ -82,16 +82,17 @@ The formula used was:
 
 `Area Share = (Continent Area / Total World Area) × 100`
 
-The numerical results should be added here from the notebook output.
+The results are shown below:
 
 | Continent | Web Mercator (%) | Equal Earth (%) |
 |---|---:|---:|
-| Africa | Add result | Add result |
-| Asia | Add result | Add result |
-| Europe | Add result | Add result |
-| North America | Add result | Add result |
-| Oceania | Add result | Add result |
-| South America | Add result | Add result |
+| Africa | 10.24 | 22.18 |
+| Asia | 14.37 | 23.14 |
+| Europe | 31.13 | 17.08 |
+| North America | 34.62 | 18.13 |
+| Oceania | 3.27 | 6.30 |
+| Seven seas (open ocean) | 0.01 | 0.01 |
+| South America | 6.36 | 13.15 |
 
 ### 2. Comparing Map Projections
 
@@ -105,7 +106,9 @@ Web Mercator makes areas near the poles look larger than their actual size. Equa
 
 ### 3. Africa and Europe
 
-The difference between the two projections is visible when comparing Africa and Europe. Web Mercator makes Europe appear larger compared with Africa, while Equal Earth gives a more realistic comparison of their areas.
+In Web Mercator, Africa has an area share of 10.24%, while Europe has 31.13%. In Equal Earth, Africa has 22.18%, while Europe has 17.08%.
+
+This shows that Web Mercator makes Europe appear much larger compared with Africa. Equal Earth gives a more realistic comparison of their areas.
 
 ## Question 3: Mapping Change
 
@@ -117,12 +120,21 @@ The formula used was:
 
 `Change = Solar Share in 2023 - Solar Share in 2013`
 
-The country counts and the country with the largest increase should be added from the notebook results.
+The results show:
 
-- Countries with an increase: Add result
-- Countries with a decrease: Add result
-- Countries with no change: Add result
-- Country with the largest increase: Add result
+- Countries with an increase: **172**
+- Countries with a decrease: **1**
+- Countries with no change: **37**
+
+The country with the largest increase was **Cook Islands**.
+
+| Detail | Value |
+|---|---|
+| Country | Cook Islands |
+| ISO Code | COK |
+| Solar Share in 2013 | 0.0% |
+| Solar Share in 2023 | 50.0% |
+| Change | 50.0 percentage points |
 
 ### 2. Mapping Change
 
